@@ -28,3 +28,7 @@ This commit provides responsive UI and front-end interactions: source tabs, YouT
 - AI summary, translation, key points and Q&A
 - PDF export and privacy-aware temporary file handling
 - Rate limits and abuse protection
+
+
+## YouTube transcript feature
+A Cloudflare Worker endpoint is included in `cloudflare-worker.js`. Follow [CLOUDFLARE_SETUP.md](CLOUDFLARE_SETUP.md) to deploy it, then set the Worker URL in `assets/js/app.js`. Transcript retrieval works only for public videos with captions that YouTube exposes. The endpoint is not an official YouTube API and may stop working if YouTube changes its undocumented player interface.
